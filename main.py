@@ -1,6 +1,6 @@
 from pathlib import Path
 
-LINE = "Our codebase gives off the vibe of a utils.py that started helpful in 2019 and now holds three auth systems and a dream."
+LINE = "Our codebase has the vibe of a migrations folder where 002_fix.sql apologizes for 001_fix.sql and 003_fix_for_real.sql means it."
 
 def main() -> None:
     out = Path("/output/entry.txt")
